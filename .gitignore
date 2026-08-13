@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.xlsx
+*.docx
+*.pdf
+.learnings/
+.github_skill_publish_token
+.DS_Store
